@@ -80,7 +80,7 @@
         -->
 
         <!-- Base Image Versions -->
-        <ubi8-minimal.image.version>8.10-1796230907</ubi8-minimal.image.version>
+        <ubi8-minimal.image.version>8.10-1796632866</ubi8-minimal.image.version>
         <ubi9.image.version>9.9-1796198050</ubi9.image.version>
         <ubi9-micro.image.version>9.9-1794478307</ubi9-micro.image.version>
         <ubi9-minimal.image.version>9.9-1796160797</ubi9-minimal.image.version>
