@@ -83,7 +83,7 @@
         <ubi8-minimal.image.version>8.10-1796632866</ubi8-minimal.image.version>
         <ubi9.image.version>9.9-1796198050</ubi9.image.version>
         <ubi9-micro.image.version>9.9-1794478307</ubi9-micro.image.version>
-        <ubi9-minimal.image.version>9.9-1796160797</ubi9-minimal.image.version>
+        <ubi9-minimal.image.version>9.9-1796753429</ubi9-minimal.image.version>
         <!-- OS Package Versions -->
         <ubi9.temurin-25-jdk.version>25.0.5.1.0.2</ubi9.temurin-25-jdk.version>
         <ubi9.procps-ng.version>3.3.17-15.el9</ubi9.procps-ng.version>
@@ -123,7 +123,7 @@
         <ubi8-minimal.temurin-17-jdk.version>17.0.21.1.0.2</ubi8-minimal.temurin-17-jdk.version>
 
         <!-- Python Runtime Versions -->
-        <python-runtime.3-14.version>3.14.10</python-runtime.3-14.version>
+        <python-runtime.3-14.version>3.14.11</python-runtime.3-14.version>
 
         <!-- PyPI Package Versions -->
         <python.setuptools.version>84.2.1</python.setuptools.version>
@@ -133,7 +133,7 @@
         <git-repo.cp-docker-utils.tag>v1.0.21</git-repo.cp-docker-utils.tag>
 
         <!-- Docker Hub Image Versions -->
-        <golang.image.version>1.27.4-trixie</golang.image.version>
+        <golang.image.version>1.27.5-trixie</golang.image.version>
 
         <!-- Application User Configuration
              User and group IDs for the non-root user (appuser) configured in Docker images.
