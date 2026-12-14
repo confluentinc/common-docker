@@ -327,7 +327,6 @@ public class EmbeddedKafkaCluster {
       cluster = clusterBuilder.build();
       cluster.format();
       cluster.startup();
-      cluster.waitForReadyBrokers();
     } catch (final Exception e) {
       throw new KafkaException("Failed to create test Kafka cluster", e);
     }
