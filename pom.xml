@@ -74,7 +74,7 @@
         -->
 
         <!-- Base Image Versions -->
-        <ubi8-minimal.image.version>8.10-1796806939</ubi8-minimal.image.version>
+        <ubi8-minimal.image.version>8.10-1797315459</ubi8-minimal.image.version>
         <ubi9-micro.image.version>9.9-1796881716</ubi9-micro.image.version>
 
         <!-- OS Package Versions -->
