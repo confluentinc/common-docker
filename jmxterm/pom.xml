@@ -42,7 +42,6 @@
 
     <dependencyManagement>
         <dependencies>
-            <!-- jcli, a jmxterm dependency, pulls jline 3.5.2, which has known CVEs. -->
             <dependency>
                 <groupId>org.jline</groupId>
                 <artifactId>jline</artifactId>
