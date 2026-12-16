@@ -29,7 +29,7 @@ LABEL description="Confluent Jmxterm Client"
 USER root
 WORKDIR /opt
 
-COPY target/jmxterm-*-uber.jar /opt/
+COPY target/jmxterm-1.0.4-uber.jar /opt/jmxterm-1.0.4-uber.jar
 
 USER appuser
 WORKDIR /home/appuser
