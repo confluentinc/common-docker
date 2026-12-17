@@ -77,10 +77,10 @@
         -->
 
         <!-- Base Image Versions -->
-        <ubi8-minimal.image.version>8.10-1797315459</ubi8-minimal.image.version>
-        <ubi9.image.version>9.9-1797411333</ubi9.image.version>
+        <ubi8-minimal.image.version>8.10-1797496006</ubi8-minimal.image.version>
+        <ubi9.image.version>9.9-1797496107</ubi9.image.version>
         <ubi9-micro.image.version>9.9-1797409667</ubi9-micro.image.version>
-        <ubi9-minimal.image.version>9.9-1797412463</ubi9-minimal.image.version>
+        <ubi9-minimal.image.version>9.9-1797496055</ubi9-minimal.image.version>
         <!-- OS Package Versions -->
         <ubi9.temurin-25-jdk.version>25.0.5.1.0.2</ubi9.temurin-25-jdk.version>
         <ubi9.procps-ng.version>3.3.17-15.el9</ubi9.procps-ng.version>
