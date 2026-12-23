@@ -23,7 +23,7 @@
     <parent>
         <groupId>io.confluent</groupId>
         <artifactId>common-docker</artifactId>
-        <version>8.3.4-0</version>
+        <version>8.4.2-0</version>
     </parent>
 
     <packaging>pom</packaging>
@@ -59,11 +59,8 @@
             <version>${jolokia-jvm.version}</version>
         </dependency>
 
-        <dependency>
-            <groupId>io.prometheus.jmx</groupId>
-            <artifactId>jmx_prometheus_javaagent</artifactId>
-            <version>${jmx_prometheus_javaagent.version}</version>
-        </dependency>
+        <!-- jmx_prometheus_javaagent: removed as a Maven dependency, fetched via
+             curl from GitHub Releases instead. -->
 
         <dependency>
             <groupId>io.confluent</groupId>
@@ -143,6 +140,7 @@
                                     <HOSTNAME_VERSION>-${ubi9.hostname.version}</HOSTNAME_VERSION>
                                     <SHADOW_UTILS_VERSION>-${ubi9.shadow-utils.version}</SHADOW_UTILS_VERSION>
                                     <CP_DOCKER_UTILS_VERSION>${git-repo.cp-docker-utils.tag}</CP_DOCKER_UTILS_VERSION>
+                                    <JMX_PROMETHEUS_JAVAAGENT_VERSION>${jmx_prometheus_javaagent.version}</JMX_PROMETHEUS_JAVAAGENT_VERSION>
                                 </args>
                             </build>
                         </image>
