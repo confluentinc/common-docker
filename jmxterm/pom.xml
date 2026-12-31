@@ -37,7 +37,7 @@
         <docker.skip-build>false</docker.skip-build>
         <docker.skip-test>true</docker.skip-test>
         <jmxterm.version>1.0.4</jmxterm.version>
-        <jline.version>3.30.17</jline.version>
+        <jline.version>4.7.1</jline.version>
     </properties>
 
     <dependencyManagement>
