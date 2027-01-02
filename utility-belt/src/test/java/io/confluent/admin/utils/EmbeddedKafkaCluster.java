@@ -25,8 +25,6 @@ import org.apache.kafka.security.JaasTestUtils;
 import org.apache.kafka.security.minikdc.MiniKdc;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
-import scala.Option;
-import scala.Option$;
 
 import javax.security.auth.login.Configuration;
 import java.io.File;
@@ -56,23 +54,11 @@ public class EmbeddedKafkaCluster {
 
   private static final Logger log = LogManager.getLogger(EmbeddedKafkaCluster.class);
 
-  private static final Option<SecurityProtocol> INTER_BROKER_SECURITY_PROTOCOL = Option.apply(SecurityProtocol.SASL_PLAINTEXT);
-  private static final boolean ENABLE_CONTROLLED_SHUTDOWN = true;
-  private static final boolean ENABLE_DELETE_TOPIC = false;
-  private static final boolean ENABLE_PLAINTEXT = true;
-  private static final boolean ENABLE_SASL_PLAINTEXT = false;
-  private static final int SASL_PLAINTEXT_PORT = 0;
-  private static final boolean ENABLE_SSL = false;
-  private static final int SSL_PORT = 0;
-  private static final int NUM_PARTITIONS = 1;
-  private static final short DEFAULT_REPLICATION_FACTOR = 1;
-  private static Option<Properties> brokerSaslProperties = Option$.MODULE$.<Properties>empty();
   private static MiniKdc kdc;
   private static File trustStoreFile;
   private static Properties saslProperties;
   private final Map<Integer, KafkaBroker> brokersById = new ConcurrentHashMap<>();
   private File jaasFilePath = null;
-  private Option<File> brokerTrustStoreFile = Option$.MODULE$.<File>empty();
   private boolean enableSASLSSL = false;
   private int numBrokers;
   private boolean isRunning = false;
@@ -125,9 +111,6 @@ public class EmbeddedKafkaCluster {
       saslProperties = new Properties();
       saslProperties.put(SaslConfigs.SASL_MECHANISM, "GSSAPI");
       saslProperties.put(BrokerSecurityConfigs.SASL_ENABLED_MECHANISMS_CONFIG, "GSSAPI");
-
-      this.brokerTrustStoreFile = Option.apply(trustStoreFile);
-      this.brokerSaslProperties = Option.apply(saslProperties);
     }
   }
 
@@ -292,29 +275,6 @@ public class EmbeddedKafkaCluster {
   }
 
   private void createKafkaBrokers() throws IOException {
-    Properties props = TestUtils
-            .createBrokerConfig(
-                    0,
-                    ENABLE_CONTROLLED_SHUTDOWN,
-                    ENABLE_DELETE_TOPIC,
-                    0,
-                    INTER_BROKER_SECURITY_PROTOCOL,
-                    this.brokerTrustStoreFile,
-                    this.brokerSaslProperties,
-                    ENABLE_PLAINTEXT,
-                    ENABLE_SASL_PLAINTEXT,
-                    SASL_PLAINTEXT_PORT,
-                    ENABLE_SSL,
-                    SSL_PORT,
-                    this.enableSASLSSL,
-                    0,
-                    Option.<String>empty(),
-                    1,
-                    false,
-                    NUM_PARTITIONS,
-                    DEFAULT_REPLICATION_FACTOR,
-                    false
-            );
     try {
       final KafkaClusterTestKit.Builder clusterBuilder = new KafkaClusterTestKit.Builder(
               new TestKitNodes.Builder()
